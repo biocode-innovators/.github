@@ -1,6 +1,6 @@
-<!-- PICTURE / BANNER SECTION -->
+<!-- BANNER SECTION -->
 <p align="center">
-  <!-- Replace "banner.png" with the exact name of the image you uploaded -->
+  <!-- Make sure your uploaded image matches this file name, or change it below -->
   <img src="./banner.png" alt="BIOCode Innovators Banner" width="100%">
 </p>
 
@@ -15,47 +15,81 @@
   Bridging the Gap Between Biology and Technology
 </p>
 
-<!-- SOCIAL MEDIA BADGES SECTION -->
+<!-- ORGANIZATION SOCIAL BADGES -->
 <p align="center">
   <a href="https://www.linkedin.com/company/biocode-innovators">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Organization LinkedIn">
   </a>
   <a href="https://github.com/biocode-innovators">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Organization GitHub">
   </a>
   <a href="mailto:biocodeinnovators13@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Organization Email">
   </a>
 </p>
 
 <hr>
 
-<!-- ABOUT SECTION -->
-<h2>About Us</h2>
+<!-- ABOUT US SECTION -->
+<h2>About BIOCode Innovators</h2>
 
 <p>
-Welcome to <b>BIOCode Innovators</b>! We are an initiative focused on bridging the gap between biology and technology through research, education, and innovation. 
+<b>BIOCode Innovators</b> is a dedicated initiative focused on bridging the gap between traditional biological sciences and modern computational technologies. We believe that the future of biological research lies in the intersection of data science, artificial intelligence, and molecular biology. 
 </p>
 <p>
-We empower bioinformatics learners by providing hands-on projects, comprehensive bootcamps, and collaborative workshops. Our work combines biological sciences with computational approaches to explore research problems, analyze scientific data, and develop technology-driven solutions.
-</p>
-
-<!-- FOUNDER SECTION -->
-<h2>Meet the Founder</h2>
-<p>
-<b>BIOCode Innovators</b> was founded by <b>Abeera Iftikhar</b> (Biotechnology Graduate | Bioinformatics | Computational Biology | AI & Technology). Her vision is to create an ecosystem where learners and researchers can bridge the gap between traditional biological sciences and modern computational tools.
+Our mission is to empower the next generation of scientists by providing accessible, high-quality education, hands-on training, and collaborative research opportunities. Through our comprehensive bootcamps, open-source projects, and expert-led workshops, we equip learners with the practical skills needed to analyze complex biological data and develop technology-driven solutions for real-world scientific challenges.
 </p>
 
 <!-- WHAT WE DO SECTION -->
-<h2>What We Do</h2>
+<h2>Our Core Activities</h2>
 
 <ul>
-  <li><b>Bioinformatics Bootcamps:</b> Training the next generation in genomics and computational biology.</li>
-  <li><b>Scientific Content Writing:</b> Creating open-source learning resources and curriculum.</li>
-  <li><b>AI-Driven Research:</b> Exploring AI applications in biological research.</li>
-  <li><b>Data Analytics & Visualization:</b> Python programming and scientific computing.</li>
-  <li><b>Collaborative Projects:</b> Building open educational and scientific tools.</li>
+  <li><b>Bioinformatics Bootcamps:</b> Intensive training programs covering core principles of biological sequence retrieval, DNA and protein sequence analysis, and genomics.</li>
+  <li><b>Scientific Content Writing:</b> Developing open-source learning resources, curriculum modules, and practical guides on AI in biology.</li>
+  <li><b>AI-Driven Research:</b> Exploring and applying artificial intelligence and machine learning models to solve complex biological research problems.</li>
+  <li><b>Data Analytics & Visualization:</b> Teaching Python programming, data mining, and scientific computing for biological datasets.</li>
+  <li><b>Collaborative Projects:</b> Building an official collaborative workspace for managing educational, research, and scientific technology-driven projects.</li>
 </ul>
+
+<hr>
+
+<!-- FOUNDER SECTION -->
+<h2>Meet the Founder</h2>
+
+<h3>Abeera Iftikhar</h3>
+<p>
+<b>Biotechnology Graduate | Bioinformatics | Computational Biology | AI & Technology</b>
+</p>
+
+<p>
+Abeera Iftikhar is a Biotechnology graduate and a Gold Medalist with a profound focus on Bioinformatics, Computational Biology, Artificial Intelligence, and Technology. She founded <b>BIOCode Innovators</b> with the vision of creating an ecosystem where learners and researchers can seamlessly integrate biological sciences with computational approaches.
+</p>
+<p>
+Her work combines biological sciences with computational methodologies to explore research problems, analyze scientific data, and develop technology-driven solutions. As a leader and innovator, she is dedicated to fostering education and research at the intersection of biology and technology.
+</p>
+
+<p><b>Areas of Expertise:</b></p>
+<ul>
+  <li>Bioinformatics and Computational Biology</li>
+  <li>Genomics, Transcriptomics and Molecular Research</li>
+  <li>AI Applications in Biological Research</li>
+  <li>Python Programming and Scientific Computing</li>
+  <li>Computational Drug Discovery</li>
+</ul>
+
+<!-- FOUNDER PERSONAL CONTACT LINKS -->
+<p><b>Connect with the Founder:</b></p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/abeera-iftikhar/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abeera LinkedIn">
+  </a>
+  <a href="https://github.com/AbeeraIftikhar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Abeera GitHub">
+  </a>
+  <a href="mailto:iftikharabeera100@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Abeera Email">
+  </a>
+</p>
 
 <hr>
 
