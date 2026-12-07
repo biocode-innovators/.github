@@ -1,11 +1,11 @@
 <!-- BANNER SECTION -->
 <p align="center">
   <!-- Make sure your uploaded image matches this file name, or change it below -->
- <img src="./banner.jpeg" alt="BIOCode Innovators Banner" width="100%">
+ <img src="./banner.jpeg" alt="BIOCODE INNOVATORS Banner" width="100%">
 </p>
 
 <!-- TITLE SECTION -->
-<h1 align="center">BIOCode Innovators</h1>
+<h1 align="center">BIOCODE INNOVATORS</h1>
 
 <p align="center">
   <b>Empowering bioinformatics learners through projects & workshops</b>
@@ -31,10 +31,10 @@
 <hr>
 
 <!-- ABOUT US SECTION -->
-<h2>About BIOCode Innovators</h2>
+<h2>About BIOCODE INNOVATORS</h2>
 
 <p>
-<b>BIOCode Innovators</b> is a dedicated initiative focused on bridging the gap between traditional biological sciences and modern computational technologies. We believe that the future of biological research lies in the intersection of data science, artificial intelligence, and molecular biology. 
+<b>BIOCODE INNOVATORS</b> is a dedicated initiative focused on bridging the gap between traditional biological sciences and modern computational technologies. We believe that the future of biological research lies in the intersection of data science, artificial intelligence, and molecular biology. 
 </p>
 <p>
 Our mission is to empower the next generation of scientists by providing accessible, high-quality education, hands-on training, and collaborative research opportunities. Through our comprehensive bootcamps, open-source projects, and expert-led workshops, we equip learners with the practical skills needed to analyze complex biological data and develop technology-driven solutions for real-world scientific challenges.
@@ -62,7 +62,7 @@ Our mission is to empower the next generation of scientists by providing accessi
 </p>
 
 <p>
-Abeera Iftikhar is a Biotechnology graduate and a Gold Medalist with a profound focus on Bioinformatics, Computational Biology, Artificial Intelligence, and Technology. She founded <b>BIOCode Innovators</b> with the vision of creating an ecosystem where learners and researchers can seamlessly integrate biological sciences with computational approaches.
+Abeera Iftikhar is a Biotechnology graduate and a Gold Medalist with a profound focus on Bioinformatics, Computational Biology, Artificial Intelligence, and Technology. She founded <b>BIOCODE INNOVATORS</b> with the vision of creating an ecosystem where learners and researchers can seamlessly integrate biological sciences with computational approaches.
 </p>
 <p>
 Her work combines biological sciences with computational methodologies to explore research problems, analyze scientific data, and develop technology-driven solutions. As a leader and innovator, she is dedicated to fostering education and research at the intersection of biology and technology.
