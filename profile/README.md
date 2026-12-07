@@ -1,7 +1,7 @@
 <!-- BANNER SECTION -->
 <p align="center">
   <!-- Make sure your uploaded image matches this file name, or change it below -->
-  <img src="./banner.png" alt="BIOCode Innovators Banner" width="100%">
+ <img src="./banner.jpeg" alt="BIOCode Innovators Banner" width="100%">
 </p>
 
 <!-- TITLE SECTION -->
